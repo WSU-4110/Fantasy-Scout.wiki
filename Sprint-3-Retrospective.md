@@ -13,3 +13,5 @@
 * Get Data in Database and test
 * Flesh out final grading 
 * Proper site navigation (login to index, logout button)
+
+Time: About 30 Minutes
