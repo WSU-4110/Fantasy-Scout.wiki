@@ -11,3 +11,5 @@
 # Sprint 2 Plans
 * Build User Accounts and Experience (FR26, FR2, FR11)
 * File Management Script for Data (FR22)
+
+Time: About 25 Minutes
