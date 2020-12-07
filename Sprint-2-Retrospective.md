@@ -12,3 +12,5 @@
 * Build site features (FR6, FR5, FR8, FR9)
 * Reformat Data
 * Import Data
+
+Time: About 20 Minutes
